@@ -1,0 +1,14 @@
+body{
+  background-color: black;
+  color: white;
+}
+
+.config{
+
+  background-color:green;
+  margin: 10px;
+  color:yellow;
+  padding:10px;
+  border-radius:10px;
+
+}
